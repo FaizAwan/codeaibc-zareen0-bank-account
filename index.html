@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bank Account Guide — Account Kholna, IBAN Aur Mobile Banking Safety</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:Arial,sans-serif;background:#f2f7f4;color:#16241e;line-height:1.6}
+header{background:#fff;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 12px #0001;z-index:9}
+.logo{font-size:23px;font-weight:900;color:#0b6e4f}.logo span{color:#c9a227}nav a{margin-left:16px;color:#333;text-decoration:none;font-weight:700}
+.hero{background:linear-gradient(120deg,#063d2c,#0b6e4f 60%,#12936a);color:#fff;padding:64px 5%;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15}.hero p{margin:16px 0;font-size:18px}.hero img{width:100%;height:320px;object-fit:cover;border-radius:18px}
+.btn{background:#c9a227;color:#fff;border:0;padding:13px 22px;border-radius:10px;font-weight:800;cursor:pointer;display:inline-block;text-decoration:none;margin:4px 4px 4px 0}
+.btn.green{background:#0b6e4f}.btn.light{background:#fff;color:#0b6e4f}
+section{padding:52px 5%}.wrap{max-width:1150px;margin:auto}h2{font-size:32px;color:#0b6e4f;text-align:center}h3{color:#0b6e4f}
+.sub{text-align:center;color:#5b6b62;margin:8px 0 28px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 5px 18px #0001}.card img{width:100%;height:165px;object-fit:cover}.card div{padding:16px}.card p{color:#52625a;font-size:14px}
+.box{background:#fff;border-radius:16px;padding:22px;box-shadow:0 5px 18px #0001}.warn{background:#fdecea;border:2px solid #c0392b;border-radius:12px;padding:16px;margin:16px 0;color:#7b1d12}
+.note{background:#fff3cd;border:1px solid #e6c85a;border-radius:12px;padding:14px;margin:16px 0}
+input,select{width:100%;padding:12px;border:1px solid #c8d8cf;border-radius:9px;margin:6px 0 12px;font-family:inherit}
+label{font-weight:700;font-size:14px}.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.result{background:#e9f6ef;border:2px dashed #0b6e4f;border-radius:14px;padding:20px;text-align:center}.result b{font-size:32px;color:#0b6e4f;display:block}
+table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:12px;border-bottom:1px solid #e3ede7;text-align:left}th{background:#0b6e4f;color:#fff}
+.check{list-style:none}.check li{padding:10px 0;border-bottom:1px solid #e3ede7}.check input{width:auto;margin-right:10px;transform:scale(1.3)}
+details{background:#fff;border-radius:12px;padding:16px 20px;margin:10px 0;box-shadow:0 3px 12px #0001}summary{font-weight:800;color:#0b6e4f;cursor:pointer}
+code{background:#e9f6ef;padding:2px 8px;border-radius:6px;font-weight:700}
+footer{background:#063d2c;color:#d7efe4;text-align:center;padding:32px 5%}
+@media(max-width:760px){.hero,.two{grid-template-columns:1fr}nav{display:none}.hero img{height:230px}}
+@media print{header,.hero,footer,.no-print{display:none!important}section{padding:14px 0}}
+</style></head><body>
+<header><div class="logo">Bank Account <span>Guide</span> 🏦</div><nav><a href="#types">Account Types</a><a href="#calc">Savings Calculator</a><a href="#safety">Safety</a><a href="#faq">FAQ</a></nav></header>
+<div class="hero"><div><h1>Bank Account — account kholna, IBAN aur mobile banking asan alfaaz mein</h1><p>Current, saving, asaan ya digital account — konsa aap ke liye sahi hai, documents kya chahiyein, aur fraud se kese bachein. Sab Roman Urdu mein.</p><a class="btn light" href="#types">Account Types Dekhein</a><a class="btn" href="#calc">Savings Calculator</a></div>
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="Bank account guide" onerror="this.src='https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80'"></div>
+<div class="wrap"><div class="warn"><b>⚠️ Zaroori note:</b> Ye ek <b>UNOFFICIAL guide</b> website hai — kisi bank ki asal website nahi. Yahan koi login, password, PIN, OTP ya account number <b>nahi</b> manga jata, aur aap bhi ye cheezein kisi website ya shakhs ko kabhi na dein. Account kholne ke liye apne bank ki branch ya official app/website hi istemal karein.</div></div>
+
+<section id="types"><div class="wrap"><h2>Account Ki Types</h2><p class="sub">Har account ka maqsad alag hai — fees aur sharaait har bank ki alag hoti hain, account kholne se pehle bank se confirm karein.</p><div class="grid" id="typeGrid"></div></div></section>
+
+<section style="background:#e4f2ea"><div class="wrap"><h2>Account Kholne Ke Documents</h2><p class="sub">Aam tor par ye documents chahiyein hote hain — asal list apne bank/branch se confirm karein.</p>
+<div class="two"><div class="box"><h3>📋 Checklist (tick karein, print bhi ho sakti hai)</h3><ul class="check" id="checkList"></ul>
+<button class="btn green no-print" onclick="window.print()">🖨 Checklist Print Karein</button></div>
+<div class="box"><h3>IBAN Kya Hota Hai?</h3><p style="margin:10px 0">IBAN aap ke account ka international number hai jo paisay bhejne/lene mein istemal hota hai. Pakistan ka IBAN <code>PK</code> se shuru hota hai aur kul <b>24 characters</b> ka hota hai.</p>
+<p>Misal (sample, asal nahi): <code>PK00 BANK 0000 0000 0000 0000</code></p>
+<ul style="margin:12px 0 0 18px"><li>IBAN kisi ko paisay <b>lene</b> ke liye dena aam tor par mehfooz hai.</li><li>Lekin PIN, password aur OTP kabhi kisi ko na dein — bank bhi nahi mangta.</li><li>Paisay bhejte waqt naam aur IBAN dono dobara check karein, galat transfer wapis mushkil hota hai.</li></ul>
+<h3 style="margin-top:18px">ATM / Debit Card</h3><p style="margin-top:8px">Card se ATM se paisay nikalte hain aur dukaan/online payment hoti hai. PIN kisi ko na batayein, card par PIN na likhein, aur ATM par PIN chhupa kar dabayein. Card kho jaye to foran bank ki helpline par call karke block karwayein.</p></div></div></div></section>
+<section id="calc"><div class="wrap"><h2>Savings Calculator (Demo)</h2><p class="sub">Har mahine bachat karein to kitna jama hoga — andazan hisaab lagayein.</p>
+<div class="two"><div class="box"><label>Mahana Bachat (Rs)</label><input type="number" id="sAmt" value="10000" min="0" oninput="calc()">
+<label>Kitne Saal</label><input type="number" id="sYears" value="5" min="1" max="40" oninput="calc()">
+<label>Sample Profit Rate (% salana)</label><input type="number" id="sRate" value="10" min="0" max="30" step="0.5" oninput="calc()">
+<div class="note"><b>Note:</b> Ye sirf <b>estimate (andaza)</b> hai, guarantee nahi. Asal profit rate har bank aur account ka alag hota hai aur waqt ke saath badalta hai — bank se confirm karein. Kuch accounts mein profit hota hi nahi (current account).</div></div>
+<div><div class="result"><span>Kul Jama (andazan)</span><b id="rTotal">Rs 0</b><span id="rDetail">—</span></div>
+<div class="box" style="margin-top:16px"><h3>Fees Confirm Karna Na Bhoolein</h3><ul style="margin:10px 0 0 18px"><li>Card ki salana fees</li><li>SMS alert charges</li><li>Minimum balance ki shart</li><li>Doosray bank transfer (IBFT) charges</li><li>Account band karne ki fees</li></ul><p style="margin-top:8px;font-size:14px;color:#52625a">Account kholne se pehle bank se fees ki list (Schedule of Charges) zaroor mangein.</p></div></div></div></div></section>
+
+<section id="safety" style="background:#e4f2ea"><div class="wrap"><h2>Mobile Banking Safety — Fraud Se Bachein</h2><p class="sub">Fraud karne walay bank ke naam par call/message karte hain — ye baatein yaad rakhein.</p>
+<div class="grid">
+<div class="card"><div><h3>🚫 OTP Kisi Ko Na Dein</h3><p>OTP sirf aap ke liye hota hai. Bank, State Bank ya koi officer phone par OTP, PIN ya password kabhi nahi mangta. Jo mange, wo fraud hai.</p></div></div>
+<div class="card"><div><h3>📱 Official App Hi Use Karein</h3><p>Bank ki app sirf Google Play / App Store se download karein. WhatsApp ya SMS ke link se app ya form na kholein.</p></div></div>
+<div class="card"><div><h3>🔐 Mazboot Password</h3><p>Password mein naam, mobile number ya date of birth na rakhein. Har account ka alag password rakhein aur kisi ke saath share na karein.</p></div></div>
+<div class="card"><div><h3>📞 Shak Ho To Bank Ko Call Karein</h3><p>Koi mashkook call/message aye to jawab na dein — khud bank ki official helpline (card ke peeche likhi hoti hai) par call karke confirm karein.</p></div></div></div>
+<div class="warn"><b>Fraud warning:</b> "Aap ka account band ho jayega", "inaam jeeta hai", "verification ke liye OTP batayein" — ye sab fraud ki pehchan hai. Foran call band karein aur bank ko ittila dein.</div></div></section>
+
+<section id="faq"><div class="wrap"><h2>FAQ — Aam Sawal</h2><p class="sub">Sawal par click karein, jawab khul jayega.</p><div id="faqBox" style="max-width:820px;margin:auto"></div></div></section>
+<footer><p><b>Bank Account Guide</b> — account kholna, IBAN aur mobile banking asan alfaaz mein.</p><p>UNOFFICIAL guide — kisi bank ki website nahi. Fees, profit aur sharaait apne bank se confirm karein. OTP/PIN kabhi kisi ko na dein.</p></footer>
+<script>
+const types=[
+['Current Account','photo-1554224155-6726b3ff858f','Roz ke len-den aur business ke liye. Is par aam tor par profit nahi milta, lekin paisay nikalna/jama karna asan hota hai.'],
+['Saving Account','photo-1579621970563-ebec7560ff3e','Bachat ke liye — rakhi hui raqam par bank ke hisab se profit mil sakta hai. Rate aur sharaait bank se confirm karein.'],
+['Asaan Account','photo-1563013544-824ae1b704d3','Kam documents aur kam balance se khulne wala account, aam aadmi ke liye. Limit aur sharaait bank se poochein.'],
+['Digital Account','photo-1563986768609-322da13575f3','Mobile app se ghar baithe khulne wala account — CNIC aur selfie/biometric se verification hoti hai, branch jana nahi parta.']];
+function img(id){return `https://images.unsplash.com/${id}?auto=format&fit=crop&w=700&q=80`}
+document.getElementById('typeGrid').innerHTML=types.map(t=>`<div class="card"><img src="${img(t[1])}" onerror="this.src='${img('photo-1554224155-6726b3ff858f')}'"><div><h3>${t[0]}</h3><p>${t[2]}</p></div></div>`).join('');
+const docs=['Asal CNIC (valid, expire na ho)','CNIC ki copy','Mobile number jo aap ke naam par ho','Ghar ka pata (bijli ka bill waghera, agar bank mange)','Aamdani ka saboot (salary slip / business, agar bank mange)','Nominee (waris) ka CNIC number','Pehli jama raqam (bank ke hisab se)'];
+document.getElementById('checkList').innerHTML=docs.map(d=>`<li><label><input type="checkbox">${d}</label></li>`).join('');
+function calc(){const amt=parseFloat(document.getElementById('sAmt').value)||0,yrs=parseFloat(document.getElementById('sYears').value)||0,rate=(parseFloat(document.getElementById('sRate').value)||0)/100;
+ const months=Math.round(yrs*12),mr=rate/12;let total=0;for(let i=0;i<months;i++){total=(total+amt)*(1+mr)}
+ const deposited=amt*months,profit=Math.max(0,total-deposited);
+ document.getElementById('rTotal').textContent='Rs '+Math.round(total).toLocaleString();
+ document.getElementById('rDetail').textContent=`Jama kiya: Rs ${deposited.toLocaleString()} + andazan profit: Rs ${Math.round(profit).toLocaleString()} (${yrs} saal, ${document.getElementById('sRate').value}% sample rate)`;}
+calc();
+const faq=[
+['Account kholne ke liye umar kitni honi chahiye?','Aam tor par 18 saal aur valid CNIC chahiye. Kam umar ke liye kuch bank minor/student account dete hain — bank se confirm karein.'],
+['Kya ghar baithe account khul sakta hai?','Ji, bohat se bank digital account mobile app se kholte hain. Sirf bank ki official app istemal karein, kisi link se nahi.'],
+['IBAN kisi ko dena mehfooz hai?','Paisay lene ke liye IBAN dena aam tor par theek hai, lekin PIN, password aur OTP kabhi na dein — in se account khali ho sakta hai.'],
+['Saving account par kitna profit milta hai?','Har bank aur account ka rate alag hota hai aur badalta rehta hai. Koi guarantee nahi — account kholne se pehle bank se mojooda rate aur sharaait confirm karein.'],
+['Card kho jaye to kya karein?','Foran bank ki official helpline par call karke card block karwayein, phir branch/app se naya card mangwayein.'],
+['Bank ki call par OTP manga jaye to?','Ye fraud hai. Asal bank kabhi OTP/PIN nahi mangta. Call band karein aur khud bank ki helpline par confirm karein.']];
+document.getElementById('faqBox').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p style="margin-top:10px">${f[1]}</p></details>`).join('');
+</script></body></html>
